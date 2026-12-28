@@ -84,6 +84,17 @@ aryan = {
 
 ---
 
+## 🌍 Open Source Contributions
+
+<table>
+<tr><th>Project</th><th>Pull request</th><th>What I changed</th></tr>
+<tr><td rowspan="3"><a href="https://github.com/Nimbleway/webrouter"><b>WebRouter</b></a> by Nimble<br><sub>Open source standard that connects AI agents to the web</sub></td><td><a href="https://github.com/Nimbleway/webrouter/pull/569"><b>#569</b></a> ✅ Merged</td><td>Added <code>include_domains</code> and <code>exclude_domains</code> support to Firecrawl search</td></tr>
+<tr><td><a href="https://github.com/Nimbleway/webrouter/pull/567"><b>#567</b></a> ✅ Merged</td><td>Made the data API refuse a zero or negative endpoint limit instead of slicing results by it</td></tr>
+<tr><td><a href="https://github.com/Nimbleway/webrouter/pull/564"><b>#564</b></a> ✅ Merged</td><td>Fixed benchmark JSONL readers so a U+2028 character in an answer no longer splits its row, and made them read rows one at a time</td></tr>
+</table>
+
+---
+
 ## 🚀 Things I've Built
 
 <table>
